@@ -112,6 +112,45 @@ h1 {
   font-weight: 650;
 }
 
+.yhwh-shots {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(9rem, 22vw, 14rem);
+  align-items: end;
+  gap: clamp(1rem, 3vw, 1.75rem);
+}
+
+.yhwh-shot { margin: 0; }
+
+.yhwh-shot a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  background: var(--panel);
+}
+
+.yhwh-shot a:hover { border-color: var(--accent); }
+
+.yhwh-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.yhwh-shot figcaption {
+  padding-block-start: .6rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+@media (max-width: 42rem) {
+  .yhwh-shots { grid-template-columns: minmax(0, 1fr); }
+  .yhwh-shot-mobile {
+    width: min(82%, 17rem);
+    margin-inline: auto;
+  }
+}
+
 .projects, .directory {
   display: grid;
   gap: .75rem;
